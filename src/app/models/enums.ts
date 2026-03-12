@@ -1,0 +1,21 @@
+export enum FitnessCategory {
+  CARDIO = 'CARDIO',
+  STRENGTH = 'STRENGTH',
+  YOGA = 'YOGA',
+  HIIT = 'HIIT',
+  FLEXIBILITY = 'FLEXIBILITY'
+}
+
+export enum DifficultyLevel {
+  BEGINNER = 'BEGINNER',
+  INTERMEDIATE = 'INTERMEDIATE',
+  ADVANCED = 'ADVANCED'
+}
+
+export enum FitnessGoal {
+  WEIGHT_LOSS = 'WEIGHT_LOSS',
+  MUSCLE_GAIN = 'MUSCLE_GAIN',
+  ENDURANCE = 'ENDURANCE',
+  FLEXIBILITY = 'FLEXIBILITY',
+  GENERAL_FITNESS = 'GENERAL_FITNESS'
+}

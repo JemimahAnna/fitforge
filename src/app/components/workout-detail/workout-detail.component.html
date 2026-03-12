@@ -1,0 +1,205 @@
+<div class="detail-page">
+  <!-- Loading -->
+  <div *ngIf="loading" class="loading-state">
+    <mat-spinner diameter="48"></mat-spinner>
+  </div>
+
+  <ng-container *ngIf="!loading && workout">
+    <!-- Hero -->
+    <div class="detail-hero" [style.background-image]="'url(' + workout.imageUrl + ')'">
+      <div class="hero-overlay">
+        <div class="hero-content">
+          <a routerLink="/workouts" class="back-link">
+            <mat-icon>arrow_back</mat-icon>
+            Back to Workouts
+          </a>
+          <div class="hero-badges">
+            <span class="cat-badge" [style.background]="getCategoryColor(workout.category)">
+              {{ workout.category }}
+            </span>
+            <span class="diff-badge" [style.color]="getDifficultyColor(workout.difficulty)">
+              ● {{ workout.difficulty }}
+            </span>
+          </div>
+          <h1 class="hero-title">{{ workout.title }}</h1>
+          <p class="hero-desc">{{ workout.description }}</p>
+
+          <div class="hero-stats">
+            <div class="hstat">
+              <mat-icon>schedule</mat-icon>
+              <span>{{ workout.duration | durationFormat }}</span>
+              <small>Duration</small>
+            </div>
+            <div class="hstat">
+              <mat-icon>fitness_center</mat-icon>
+              <span>{{ workout.exercises.length }}</span>
+              <small>Exercises</small>
+            </div>
+            <div class="hstat">
+              <mat-icon>timer</mat-icon>
+              <span>{{ getTotalRestTime() }}s</span>
+              <small>Total Rest</small>
+            </div>
+          </div>
+
+          <button mat-flat-button class="log-btn" (click)="openLogDialog()">
+            <mat-icon>add_circle</mat-icon>
+            Log This Workout
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs-section">
+      <mat-tab-group class="detail-tabs" animationDuration="200ms">
+
+        <!-- Overview Tab -->
+        <mat-tab label="Overview">
+          <div class="tab-content">
+            <div class="overview-grid">
+              <div class="info-card">
+                <h3>About This Workout</h3>
+                <p>{{ workout.description }}</p>
+              </div>
+              <div class="info-card">
+                <h3>Muscle Groups Targeted</h3>
+                <div class="muscle-tags">
+                  <span *ngFor="let muscle of getMuscleGroups()" class="muscle-tag">
+                    {{ muscle }}
+                  </span>
+                </div>
+              </div>
+              <div class="info-card full-width">
+                <h3>Quick Stats</h3>
+                <div class="quick-stats">
+                  <div class="qs">
+                    <span class="qs-val">{{ workout.exercises.length }}</span>
+                    <span class="qs-label">Total Exercises</span>
+                  </div>
+                  <div class="qs">
+                    <span class="qs-val">{{ workout.duration }}</span>
+                    <span class="qs-label">Minutes</span>
+                  </div>
+                  <div class="qs">
+                    <span class="qs-val" [style.color]="getDifficultyColor(workout.difficulty)">
+                      {{ workout.difficulty }}
+                    </span>
+                    <span class="qs-label">Level</span>
+                  </div>
+                  <div class="qs">
+                    <span class="qs-val" [style.color]="getCategoryColor(workout.category)">
+                      {{ workout.category }}
+                    </span>
+                    <span class="qs-label">Category</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </mat-tab>
+
+        <!-- Exercises Tab -->
+        <mat-tab label="Exercises">
+          <div class="tab-content">
+            <mat-accordion class="exercises-accordion" multi>
+              <mat-expansion-panel
+                *ngFor="let ex of workout.exercises; let i = index"
+                class="exercise-panel">
+                <mat-expansion-panel-header>
+                  <mat-panel-title class="panel-title">
+                    <span class="ex-number">{{ i + 1 }}</span>
+                    <span class="ex-name">{{ ex.name }}</span>
+                  </mat-panel-title>
+                  <mat-panel-description class="panel-desc">
+                    <span class="ex-muscle">{{ ex.muscleGroup }}</span>
+                    <span class="ex-meta">{{ ex.sets }}×{{ ex.reps }}</span>
+                  </mat-panel-description>
+                </mat-expansion-panel-header>
+
+                <div class="exercise-detail">
+                  <div class="ex-stats-row">
+                    <div class="ex-stat">
+                      <mat-icon>repeat</mat-icon>
+                      <span>{{ ex.sets }} sets</span>
+                    </div>
+                    <div class="ex-stat">
+                      <mat-icon>sports</mat-icon>
+                      <span>{{ ex.reps }} reps</span>
+                    </div>
+                    <div class="ex-stat">
+                      <mat-icon>timer</mat-icon>
+                      <span>{{ ex.restSeconds }}s rest</span>
+                    </div>
+                  </div>
+
+                  <p class="ex-instructions">{{ ex.instructions }}</p>
+
+                  <div class="video-wrapper" *ngIf="ex.videoUrl">
+                    <iframe
+                      [src]="ex.videoUrl"
+                      title="{{ ex.name }} tutorial"
+                      frameborder="0"
+                      allow="accelerometer; autoplay; encrypted-media; gyroscope"
+                      allowfullscreen>
+                    </iframe>
+                  </div>
+                </div>
+              </mat-expansion-panel>
+            </mat-accordion>
+          </div>
+        </mat-tab>
+
+        <!-- Schedule Tab -->
+        <mat-tab label="Schedule">
+          <div class="tab-content">
+            <div class="schedule-card">
+              <h3>Recommended Schedule</h3>
+              <div class="schedule-grid">
+                <ng-container *ngIf="workout.difficulty === 'BEGINNER'">
+                  <div class="schedule-day active">Mon</div>
+                  <div class="schedule-day">Tue</div>
+                  <div class="schedule-day active">Wed</div>
+                  <div class="schedule-day">Thu</div>
+                  <div class="schedule-day active">Fri</div>
+                  <div class="schedule-day">Sat</div>
+                  <div class="schedule-day">Sun</div>
+                </ng-container>
+                <ng-container *ngIf="workout.difficulty === 'INTERMEDIATE'">
+                  <div class="schedule-day active">Mon</div>
+                  <div class="schedule-day">Tue</div>
+                  <div class="schedule-day active">Wed</div>
+                  <div class="schedule-day active">Thu</div>
+                  <div class="schedule-day">Fri</div>
+                  <div class="schedule-day active">Sat</div>
+                  <div class="schedule-day">Sun</div>
+                </ng-container>
+                <ng-container *ngIf="workout.difficulty === 'ADVANCED'">
+                  <div class="schedule-day active">Mon</div>
+                  <div class="schedule-day active">Tue</div>
+                  <div class="schedule-day">Wed</div>
+                  <div class="schedule-day active">Thu</div>
+                  <div class="schedule-day active">Fri</div>
+                  <div class="schedule-day active">Sat</div>
+                  <div class="schedule-day">Sun</div>
+                </ng-container>
+              </div>
+              <p class="schedule-note">
+                <mat-icon>info</mat-icon>
+                Rest days are crucial for recovery and muscle growth. Listen to your body.
+              </p>
+            </div>
+          </div>
+        </mat-tab>
+
+      </mat-tab-group>
+    </div>
+  </ng-container>
+
+  <!-- Not found -->
+  <div *ngIf="!loading && !workout" class="not-found">
+    <mat-icon>error_outline</mat-icon>
+    <h2>Workout not found</h2>
+    <a routerLink="/workouts" mat-flat-button class="back-btn">Back to Workouts</a>
+  </div>
+</div>

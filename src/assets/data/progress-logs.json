@@ -1,0 +1,167 @@
+[
+  {
+    "id": "p001",
+    "userId": "u001",
+    "workoutId": "w003",
+    "workoutTitle": "Power Lifter Foundation",
+    "date": "2024-12-01",
+    "durationMinutes": 65,
+    "caloriesBurned": 420,
+    "notes": "Felt strong today, hit new PR on squats.",
+    "completedExercises": ["e010", "e011", "e012", "e013", "e014"]
+  },
+  {
+    "id": "p002",
+    "userId": "u001",
+    "workoutId": "w001",
+    "workoutTitle": "Morning Cardio Blast",
+    "date": "2024-12-03",
+    "durationMinutes": 32,
+    "caloriesBurned": 310,
+    "notes": "Good warm-up session.",
+    "completedExercises": ["e001", "e002", "e003", "e004"]
+  },
+  {
+    "id": "p003",
+    "userId": "u001",
+    "workoutId": "w007",
+    "workoutTitle": "Inferno HIIT",
+    "date": "2024-12-05",
+    "durationMinutes": 30,
+    "caloriesBurned": 480,
+    "notes": "Brutal but effective.",
+    "completedExercises": ["e029", "e030", "e031"]
+  },
+  {
+    "id": "p004",
+    "userId": "u001",
+    "workoutId": "w003",
+    "workoutTitle": "Power Lifter Foundation",
+    "date": "2024-12-06",
+    "durationMinutes": 70,
+    "caloriesBurned": 450,
+    "notes": "Added 5kg to deadlift.",
+    "completedExercises": ["e010", "e011", "e012", "e013", "e014"]
+  },
+  {
+    "id": "p005",
+    "userId": "u001",
+    "workoutId": "w004",
+    "workoutTitle": "Bodyweight Strength Circuit",
+    "date": "2024-12-08",
+    "durationMinutes": 42,
+    "caloriesBurned": 290,
+    "notes": "Active recovery day.",
+    "completedExercises": ["e015", "e016", "e017", "e018", "e019"]
+  },
+  {
+    "id": "p006",
+    "userId": "u001",
+    "workoutId": "w002",
+    "workoutTitle": "Sprint Interval Training",
+    "date": "2024-12-10",
+    "durationMinutes": 48,
+    "caloriesBurned": 560,
+    "notes": "New best on sprint intervals.",
+    "completedExercises": ["e005", "e006", "e007", "e008"]
+  },
+  {
+    "id": "p007",
+    "userId": "u001",
+    "workoutId": "w003",
+    "workoutTitle": "Power Lifter Foundation",
+    "date": "2024-12-11",
+    "durationMinutes": 68,
+    "caloriesBurned": 440,
+    "notes": "Solid session, all reps completed.",
+    "completedExercises": ["e010", "e011", "e012", "e013"]
+  },
+  {
+    "id": "p008",
+    "userId": "u001",
+    "workoutId": "w007",
+    "workoutTitle": "Inferno HIIT",
+    "date": "2024-12-13",
+    "durationMinutes": 30,
+    "caloriesBurned": 510,
+    "notes": "Best HIIT session yet.",
+    "completedExercises": ["e029", "e030", "e031", "e032", "e033"]
+  },
+  {
+    "id": "p009",
+    "userId": "u001",
+    "workoutId": "w005",
+    "workoutTitle": "Sunrise Flow Yoga",
+    "date": "2024-12-14",
+    "durationMinutes": 38,
+    "caloriesBurned": 180,
+    "notes": "Great mobility work, needed this.",
+    "completedExercises": ["e020", "e021", "e022", "e023"]
+  },
+  {
+    "id": "p010",
+    "userId": "u001",
+    "workoutId": "w003",
+    "workoutTitle": "Power Lifter Foundation",
+    "date": "2024-12-16",
+    "durationMinutes": 72,
+    "caloriesBurned": 470,
+    "notes": "Feeling stronger every week.",
+    "completedExercises": ["e010", "e011", "e012", "e013", "e014"]
+  },
+  {
+    "id": "p011",
+    "userId": "u001",
+    "workoutId": "w002",
+    "workoutTitle": "Sprint Interval Training",
+    "date": "2024-12-18",
+    "durationMinutes": 46,
+    "caloriesBurned": 540,
+    "notes": "Cardio improving noticeably.",
+    "completedExercises": ["e005", "e006", "e007", "e008", "e009"]
+  },
+  {
+    "id": "p012",
+    "userId": "u001",
+    "workoutId": "w007",
+    "workoutTitle": "Inferno HIIT",
+    "date": "2024-12-20",
+    "durationMinutes": 30,
+    "caloriesBurned": 490,
+    "notes": "Quick lunch break session.",
+    "completedExercises": ["e029", "e031", "e033"]
+  },
+  {
+    "id": "p013",
+    "userId": "u001",
+    "workoutId": "w003",
+    "workoutTitle": "Power Lifter Foundation",
+    "date": "2024-12-22",
+    "durationMinutes": 75,
+    "caloriesBurned": 460,
+    "notes": "Pre-holiday big session.",
+    "completedExercises": ["e010", "e011", "e012", "e013", "e014"]
+  },
+  {
+    "id": "p014",
+    "userId": "u001",
+    "workoutId": "w008",
+    "workoutTitle": "Full Body Flexibility Reset",
+    "date": "2024-12-26",
+    "durationMinutes": 47,
+    "caloriesBurned": 150,
+    "notes": "Post-holiday recovery stretch.",
+    "completedExercises": ["e034", "e035", "e036", "e037", "e038", "e039"]
+  },
+  {
+    "id": "p015",
+    "userId": "u001",
+    "workoutId": "w003",
+    "workoutTitle": "Power Lifter Foundation",
+    "date": "2024-12-28",
+    "durationMinutes": 67,
+    "caloriesBurned": 435,
+    "notes": "Strong finish to the month!",
+    "completedExercises": ["e010", "e011", "e012", "e013", "e014"]
+  }
+]

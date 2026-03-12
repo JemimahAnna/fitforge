@@ -1,0 +1,101 @@
+<div class="settings-page">
+  <div class="settings-grid">
+
+    <!-- Notifications -->
+    <div class="settings-card">
+      <div class="settings-card-header">
+        <mat-icon class="card-icon notif">notifications</mat-icon>
+        <h3>Notifications</h3>
+      </div>
+      <div class="toggles-list">
+        <div class="toggle-item">
+          <div class="toggle-info">
+            <span class="toggle-label">Workout Reminders</span>
+            <span class="toggle-desc">Daily reminders to complete your workout</span>
+          </div>
+          <mat-slide-toggle
+            [(ngModel)]="notifications.workoutReminders"
+            class="custom-toggle">
+          </mat-slide-toggle>
+        </div>
+        <div class="toggle-item">
+          <div class="toggle-info">
+            <span class="toggle-label">Progress Updates</span>
+            <span class="toggle-desc">Weekly summary of your progress</span>
+          </div>
+          <mat-slide-toggle
+            [(ngModel)]="notifications.progressUpdates"
+            class="custom-toggle">
+          </mat-slide-toggle>
+        </div>
+        <div class="toggle-item">
+          <div class="toggle-info">
+            <span class="toggle-label">New Workouts</span>
+            <span class="toggle-desc">Get notified about new workout plans</span>
+          </div>
+          <mat-slide-toggle
+            [(ngModel)]="notifications.newWorkouts"
+            class="custom-toggle">
+          </mat-slide-toggle>
+        </div>
+      </div>
+    </div>
+
+    <!-- Appearance -->
+    <div class="settings-card">
+      <div class="settings-card-header">
+        <mat-icon class="card-icon theme">palette</mat-icon>
+        <h3>Appearance</h3>
+      </div>
+      <div class="toggles-list">
+        <div class="toggle-item">
+          <div class="toggle-info">
+            <span class="toggle-label">Dark Theme</span>
+            <span class="toggle-desc">Use dark background throughout the app</span>
+          </div>
+          <mat-slide-toggle
+            [(ngModel)]="darkTheme"
+            (change)="onThemeToggle()"
+            class="custom-toggle">
+          </mat-slide-toggle>
+        </div>
+        <div class="toggle-item">
+          <div class="toggle-info">
+            <span class="toggle-label">Metric Units</span>
+            <span class="toggle-desc">
+              {{ metricUnits ? 'Using kg and cm' : 'Using lb and inches' }}
+            </span>
+          </div>
+          <mat-slide-toggle
+            [(ngModel)]="metricUnits"
+            (change)="onUnitsToggle()"
+            class="custom-toggle">
+          </mat-slide-toggle>
+        </div>
+      </div>
+    </div>
+
+    <!-- Danger Zone -->
+    <div class="settings-card danger-zone">
+      <div class="settings-card-header">
+        <mat-icon class="card-icon danger">dangerous</mat-icon>
+        <h3>Danger Zone</h3>
+      </div>
+      <div class="danger-content">
+        <div class="danger-item">
+          <div class="danger-info">
+            <span class="danger-label">Reset All Progress</span>
+            <span class="danger-desc">
+              Permanently delete all workout logs and progress data. This cannot be undone.
+            </span>
+          </div>
+          <button mat-flat-button (click)="openResetDialog()" class="danger-btn">
+            <mat-icon>delete_forever</mat-icon>
+            Reset Progress
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>

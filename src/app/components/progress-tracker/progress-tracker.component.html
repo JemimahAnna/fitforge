@@ -1,0 +1,182 @@
+<div class="page-container">
+  <!-- Hero -->
+  <div class="page-hero">
+    <div class="hero-content">
+      <span class="hero-eyebrow">Your Journey</span>
+      <h1 class="hero-title">Progress <span class="accent">Tracker</span></h1>
+    </div>
+  </div>
+
+  <!-- Loading -->
+  <div *ngIf="loading" class="loading-state">
+    <mat-spinner diameter="48"></mat-spinner>
+    <p>Loading your progress...</p>
+  </div>
+
+  <ng-container *ngIf="!loading">
+    <div class="page-body">
+      <!-- Stats Grid -->
+      <div class="stats-grid">
+        <mat-card class="stat-card">
+          <div class="stat-inner">
+            <div class="stat-icon-wrap blue">
+              <mat-icon>fitness_center</mat-icon>
+            </div>
+            <div class="stat-info">
+              <span class="stat-value">{{ totalWorkouts }}</span>
+              <span class="stat-label">Total Workouts</span>
+            </div>
+          </div>
+        </mat-card>
+
+        <mat-card class="stat-card">
+          <div class="stat-inner">
+            <div class="stat-icon-wrap orange">
+              <mat-icon>local_fire_department</mat-icon>
+            </div>
+            <div class="stat-info">
+              <span class="stat-value">{{ totalCalories | number }}</span>
+              <span class="stat-label">Total Calories</span>
+            </div>
+          </div>
+        </mat-card>
+
+        <mat-card class="stat-card">
+          <div class="stat-inner">
+            <div class="stat-icon-wrap yellow">
+              <mat-icon>whatshot</mat-icon>
+            </div>
+            <div class="stat-info">
+              <span class="stat-value">{{ currentStreak }}</span>
+              <span class="stat-label">Day Streak 🔥</span>
+            </div>
+          </div>
+        </mat-card>
+
+        <mat-card class="stat-card">
+          <div class="stat-inner">
+            <div class="stat-icon-wrap green">
+              <mat-icon>timer</mat-icon>
+            </div>
+            <div class="stat-info">
+              <span class="stat-value">{{ avgDuration | durationFormat }}</span>
+              <span class="stat-label">Avg Duration</span>
+            </div>
+          </div>
+        </mat-card>
+      </div>
+
+      <!-- Charts Row -->
+      <div class="charts-row">
+        <mat-card class="chart-card">
+          <div class="chart-header">
+            <h3 class="chart-title">Calories Burned</h3>
+            <span class="chart-sub">Last 15 sessions</span>
+          </div>
+          <div class="chart-wrap">
+            <canvas baseChart
+              [data]="caloriesChartData"
+              [options]="caloriesChartOptions"
+              type="line">
+            </canvas>
+          </div>
+        </mat-card>
+
+        <mat-card class="chart-card">
+          <div class="chart-header">
+            <h3 class="chart-title">Weekly Volume</h3>
+            <span class="chart-sub">Workouts per week</span>
+          </div>
+          <div class="chart-wrap">
+            <canvas baseChart
+              [data]="weeklyChartData"
+              [options]="weeklyChartOptions"
+              type="bar">
+            </canvas>
+          </div>
+        </mat-card>
+      </div>
+
+      <!-- Bottom Row -->
+      <div class="bottom-row">
+        <!-- Recent Activity -->
+        <mat-card class="activity-card">
+          <div class="card-header">
+            <h3>Recent Activity</h3>
+            <span class="count-badge">{{ recentLogs.length }} sessions</span>
+          </div>
+          <mat-list class="activity-list">
+            <mat-list-item
+              *ngFor="let log of recentLogs"
+              class="activity-item">
+              <div class="activity-dot" [style.background]="getCategoryColor(log.workoutId)" matListItemAvatar></div>
+              <div matListItemTitle class="activity-title">{{ log.workoutTitle }}</div>
+              <div matListItemLine class="activity-meta">
+                <span>{{ log.date | date:'MMM d' }}</span>
+                <span>{{ log.durationMinutes | durationFormat }}</span>
+                <span class="calories">{{ log.caloriesBurned }} kcal</span>
+              </div>
+            </mat-list-item>
+            <div *ngIf="recentLogs.length === 0" class="empty-activity">
+              <mat-icon>directions_run</mat-icon>
+              <p>No workouts logged yet</p>
+            </div>
+          </mat-list>
+        </mat-card>
+
+        <!-- Log Form -->
+        <mat-card class="log-form-card">
+          <div class="card-header">
+            <h3>Log a Workout</h3>
+          </div>
+          <form [formGroup]="logForm" (ngSubmit)="onLogSubmit()" class="log-form">
+            <mat-form-field appearance="outline" class="full-width">
+              <mat-label>Workout</mat-label>
+              <mat-select formControlName="workoutId">
+                <mat-option *ngFor="let w of workouts" [value]="w.id">{{ w.title }}</mat-option>
+              </mat-select>
+              <mat-error *ngIf="logForm.get('workoutId')?.hasError('required')">Please select a workout</mat-error>
+            </mat-form-field>
+
+            <mat-form-field appearance="outline" class="full-width">
+              <mat-label>Date</mat-label>
+              <input matInput [matDatepicker]="picker" formControlName="date">
+              <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+              <mat-datepicker #picker></mat-datepicker>
+              <mat-error *ngIf="logForm.get('date')?.hasError('required')">Date required</mat-error>
+            </mat-form-field>
+
+            <div class="form-row">
+              <mat-form-field appearance="outline" class="half-width">
+                <mat-label>Duration (min)</mat-label>
+                <input matInput type="number" formControlName="durationMinutes">
+                <mat-error *ngIf="logForm.get('durationMinutes')?.hasError('required')">Required</mat-error>
+                <mat-error *ngIf="logForm.get('durationMinutes')?.hasError('min')">Min 1</mat-error>
+                <mat-error *ngIf="logForm.get('durationMinutes')?.hasError('max')">Max 300</mat-error>
+              </mat-form-field>
+
+              <mat-form-field appearance="outline" class="half-width">
+                <mat-label>Calories</mat-label>
+                <input matInput type="number" formControlName="caloriesBurned">
+                <mat-error *ngIf="logForm.get('caloriesBurned')?.hasError('required')">Required</mat-error>
+                <mat-error *ngIf="logForm.get('caloriesBurned')?.hasError('min')">Min 0</mat-error>
+                <mat-error *ngIf="logForm.get('caloriesBurned')?.hasError('max')">Max 2000</mat-error>
+              </mat-form-field>
+            </div>
+
+            <mat-form-field appearance="outline" class="full-width">
+              <mat-label>Notes (optional)</mat-label>
+              <textarea matInput formControlName="notes" rows="2" maxlength="500"></textarea>
+              <mat-hint align="end">{{ (logForm.get('notes')?.value || '').length }}/500</mat-hint>
+            </mat-form-field>
+
+            <button mat-flat-button type="submit" [disabled]="logForm.invalid || saving" class="submit-btn">
+              <mat-icon>add</mat-icon>
+              {{ saving ? 'Saving...' : 'Add Entry' }}
+            </button>
+          </form>
+        </mat-card>
+      </div>
+    </div>
+  </ng-container>
+</div>

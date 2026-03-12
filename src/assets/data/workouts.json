@@ -1,0 +1,480 @@
+[
+  {
+    "id": "w001",
+    "title": "Morning Cardio Blast",
+    "category": "CARDIO",
+    "difficulty": "BEGINNER",
+    "duration": 30,
+    "description": "A energizing low-impact cardio session designed to kickstart your metabolism and boost energy levels for the entire day.",
+    "imageUrl": "https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=800",
+    "exercises": [
+      {
+        "id": "e001",
+        "name": "Jumping Jacks",
+        "sets": 3,
+        "reps": 30,
+        "restSeconds": 30,
+        "videoUrl": "https://www.youtube.com/embed/c4DAnQ6DtF8",
+        "muscleGroup": "Full Body",
+        "instructions": "Stand with feet together, arms at sides. Jump while spreading legs and raising arms above head, then return to start."
+      },
+      {
+        "id": "e002",
+        "name": "High Knees",
+        "sets": 3,
+        "reps": 40,
+        "restSeconds": 30,
+        "videoUrl": "https://www.youtube.com/embed/oDdkytliOqE",
+        "muscleGroup": "Core, Legs",
+        "instructions": "Run in place, driving knees up to hip level alternately. Keep core tight and arms pumping."
+      },
+      {
+        "id": "e003",
+        "name": "Butt Kicks",
+        "sets": 3,
+        "reps": 40,
+        "restSeconds": 30,
+        "videoUrl": "https://www.youtube.com/embed/p-gSn_S8Sia",
+        "muscleGroup": "Hamstrings",
+        "instructions": "Run in place, kicking heels up toward glutes. Keep torso upright and arms moving naturally."
+      },
+      {
+        "id": "e004",
+        "name": "Mountain Climbers",
+        "sets": 3,
+        "reps": 20,
+        "restSeconds": 45,
+        "videoUrl": "https://www.youtube.com/embed/nmwgirgXLYM",
+        "muscleGroup": "Core, Shoulders",
+        "instructions": "Start in push-up position. Alternate driving knees toward chest rapidly while keeping hips level."
+      }
+    ]
+  },
+  {
+    "id": "w002",
+    "title": "Sprint Interval Training",
+    "category": "CARDIO",
+    "difficulty": "ADVANCED",
+    "duration": 45,
+    "description": "High-intensity sprint intervals that push your cardiovascular limits and maximize fat burning in minimal time.",
+    "imageUrl": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800",
+    "exercises": [
+      {
+        "id": "e005",
+        "name": "Warm-up Jog",
+        "sets": 1,
+        "reps": 1,
+        "restSeconds": 0,
+        "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "muscleGroup": "Full Body",
+        "instructions": "Light jog for 5 minutes to warm up muscles and gradually raise heart rate."
+      },
+      {
+        "id": "e006",
+        "name": "Sprint Burst",
+        "sets": 8,
+        "reps": 1,
+        "restSeconds": 90,
+        "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "muscleGroup": "Legs, Core",
+        "instructions": "Sprint at maximum effort for 30 seconds. Focus on powerful arm drive and full stride length."
+      },
+      {
+        "id": "e007",
+        "name": "Box Jumps",
+        "sets": 4,
+        "reps": 10,
+        "restSeconds": 60,
+        "videoUrl": "https://www.youtube.com/embed/52r_Ul5k03g",
+        "muscleGroup": "Glutes, Quads",
+        "instructions": "Stand facing box, bend knees and explosively jump onto box. Land softly and step back down."
+      },
+      {
+        "id": "e008",
+        "name": "Burpees",
+        "sets": 4,
+        "reps": 15,
+        "restSeconds": 60,
+        "videoUrl": "https://www.youtube.com/embed/818OzQVCuqo",
+        "muscleGroup": "Full Body",
+        "instructions": "Squat down, jump feet back to plank, do push-up, jump feet forward, explosively jump up with arms overhead."
+      },
+      {
+        "id": "e009",
+        "name": "Battle Rope Waves",
+        "sets": 4,
+        "reps": 30,
+        "restSeconds": 45,
+        "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "muscleGroup": "Shoulders, Core",
+        "instructions": "Grip rope ends, create alternating waves using powerful arm movements. Keep core braced throughout."
+      }
+    ]
+  },
+  {
+    "id": "w003",
+    "title": "Power Lifter Foundation",
+    "category": "STRENGTH",
+    "difficulty": "INTERMEDIATE",
+    "duration": 60,
+    "description": "Build raw strength with compound movements targeting all major muscle groups using progressive overload principles.",
+    "imageUrl": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800",
+    "exercises": [
+      {
+        "id": "e010",
+        "name": "Barbell Back Squat",
+        "sets": 5,
+        "reps": 5,
+        "restSeconds": 180,
+        "videoUrl": "https://www.youtube.com/embed/ultWZbUMPL8",
+        "muscleGroup": "Quads, Glutes, Hamstrings",
+        "instructions": "Bar on upper traps, feet shoulder-width. Descend until thighs parallel to floor, drive through heels to stand."
+      },
+      {
+        "id": "e011",
+        "name": "Conventional Deadlift",
+        "sets": 5,
+        "reps": 5,
+        "restSeconds": 180,
+        "videoUrl": "https://www.youtube.com/embed/op9kVnSso6Q",
+        "muscleGroup": "Posterior Chain",
+        "instructions": "Stand over bar, hip-width stance. Hinge at hips to grip bar, keep back flat, drive through floor to stand."
+      },
+      {
+        "id": "e012",
+        "name": "Bench Press",
+        "sets": 5,
+        "reps": 5,
+        "restSeconds": 150,
+        "videoUrl": "https://www.youtube.com/embed/vcBig73ojpE",
+        "muscleGroup": "Chest, Triceps, Shoulders",
+        "instructions": "Lie on bench, bar over lower chest. Grip slightly wider than shoulder-width, lower with control, press explosively."
+      },
+      {
+        "id": "e013",
+        "name": "Overhead Press",
+        "sets": 4,
+        "reps": 8,
+        "restSeconds": 120,
+        "videoUrl": "https://www.youtube.com/embed/F3QY5vMz_6I",
+        "muscleGroup": "Shoulders, Triceps",
+        "instructions": "Bar at collar bone height, grip shoulder-width. Press directly overhead until arms lock out, lower with control."
+      },
+      {
+        "id": "e014",
+        "name": "Barbell Row",
+        "sets": 4,
+        "reps": 8,
+        "restSeconds": 120,
+        "videoUrl": "https://www.youtube.com/embed/FWJR5Ve8bnQ",
+        "muscleGroup": "Back, Biceps",
+        "instructions": "Hinge forward 45°, pull bar to lower ribs, squeezing shoulder blades together. Lower with control."
+      }
+    ]
+  },
+  {
+    "id": "w004",
+    "title": "Bodyweight Strength Circuit",
+    "category": "STRENGTH",
+    "difficulty": "BEGINNER",
+    "duration": 40,
+    "description": "No equipment needed! Build functional strength and muscle with challenging bodyweight movements suitable for home workouts.",
+    "imageUrl": "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800",
+    "exercises": [
+      {
+        "id": "e015",
+        "name": "Push-ups",
+        "sets": 4,
+        "reps": 15,
+        "restSeconds": 60,
+        "videoUrl": "https://www.youtube.com/embed/IODxDxX7oi4",
+        "muscleGroup": "Chest, Triceps, Shoulders",
+        "instructions": "Plank position, hands slightly wider than shoulders. Lower chest to floor, press back up keeping body rigid."
+      },
+      {
+        "id": "e016",
+        "name": "Bodyweight Squats",
+        "sets": 4,
+        "reps": 20,
+        "restSeconds": 60,
+        "videoUrl": "https://www.youtube.com/embed/aclHkVaku9U",
+        "muscleGroup": "Quads, Glutes",
+        "instructions": "Feet shoulder-width, toes slightly out. Sit back and down until thighs parallel, keep chest up."
+      },
+      {
+        "id": "e017",
+        "name": "Pull-ups",
+        "sets": 3,
+        "reps": 8,
+        "restSeconds": 90,
+        "videoUrl": "https://www.youtube.com/embed/eGo4IYlbE5g",
+        "muscleGroup": "Back, Biceps",
+        "instructions": "Hang from bar with overhand grip. Pull chest to bar by squeezing shoulder blades and driving elbows down."
+      },
+      {
+        "id": "e018",
+        "name": "Dips",
+        "sets": 3,
+        "reps": 12,
+        "restSeconds": 60,
+        "videoUrl": "https://www.youtube.com/embed/2z8JmcrW-As",
+        "muscleGroup": "Triceps, Chest",
+        "instructions": "Grip parallel bars, arms straight. Lower until elbows at 90°, press back up without locking elbows fully."
+      },
+      {
+        "id": "e019",
+        "name": "Plank Hold",
+        "sets": 3,
+        "reps": 1,
+        "restSeconds": 60,
+        "videoUrl": "https://www.youtube.com/embed/pSHjTRCQxIw",
+        "muscleGroup": "Core",
+        "instructions": "Forearms on floor, body in straight line. Hold position squeezing abs and glutes for 60 seconds."
+      }
+    ]
+  },
+  {
+    "id": "w005",
+    "title": "Sunrise Flow Yoga",
+    "category": "YOGA",
+    "difficulty": "BEGINNER",
+    "duration": 35,
+    "description": "A gentle morning yoga flow to wake up the body, improve mobility, and set a positive intention for the day ahead.",
+    "imageUrl": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800",
+    "exercises": [
+      {
+        "id": "e020",
+        "name": "Sun Salutation A",
+        "sets": 5,
+        "reps": 1,
+        "restSeconds": 15,
+        "videoUrl": "https://www.youtube.com/embed/73sjOu0g58M",
+        "muscleGroup": "Full Body",
+        "instructions": "Flow through mountain pose, forward fold, plank, cobra, downward dog. Move with breath, inhale to extend, exhale to fold."
+      },
+      {
+        "id": "e021",
+        "name": "Warrior I",
+        "sets": 2,
+        "reps": 1,
+        "restSeconds": 30,
+        "videoUrl": "https://www.youtube.com/embed/k54NB3qVGhU",
+        "muscleGroup": "Hips, Shoulders",
+        "instructions": "Step foot forward into lunge, back heel grounded at 45°. Arms overhead, sink hips, gaze upward. Hold 30 seconds each side."
+      },
+      {
+        "id": "e022",
+        "name": "Child's Pose",
+        "sets": 1,
+        "reps": 1,
+        "restSeconds": 0,
+        "videoUrl": "https://www.youtube.com/embed/eqVMAPM00DM",
+        "muscleGroup": "Back, Hips",
+        "instructions": "Kneel, sit back on heels, fold forward with arms extended. Breathe deeply into lower back for 2 minutes."
+      },
+      {
+        "id": "e023",
+        "name": "Pigeon Pose",
+        "sets": 2,
+        "reps": 1,
+        "restSeconds": 0,
+        "videoUrl": "https://www.youtube.com/embed/d2GkDlJFCDE",
+        "muscleGroup": "Hip Flexors, Glutes",
+        "instructions": "From downward dog, bring right knee to right wrist. Extend left leg back. Lower to forearms or floor. Hold 1 min each side."
+      }
+    ]
+  },
+  {
+    "id": "w006",
+    "title": "Power Vinyasa Flow",
+    "category": "YOGA",
+    "difficulty": "ADVANCED",
+    "duration": 60,
+    "description": "Dynamic, challenging yoga sequence that builds strength, flexibility and mental focus through continuous flowing movement.",
+    "imageUrl": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800",
+    "exercises": [
+      {
+        "id": "e024",
+        "name": "Crow Pose",
+        "sets": 3,
+        "reps": 1,
+        "restSeconds": 30,
+        "videoUrl": "https://www.youtube.com/embed/-sZE9u_lmKQ",
+        "muscleGroup": "Core, Arms",
+        "instructions": "Squat, plant hands, place knees on upper arms. Lean forward transferring weight to hands, lift feet. Hold 15-30 seconds."
+      },
+      {
+        "id": "e025",
+        "name": "Headstand",
+        "sets": 2,
+        "reps": 1,
+        "restSeconds": 60,
+        "videoUrl": "https://www.youtube.com/embed/7OqKnmXkuoc",
+        "muscleGroup": "Core, Shoulders",
+        "instructions": "Forearms on mat forming triangle with head. Walk feet in, lift hips, slowly straighten legs. Hold 1-2 minutes."
+      },
+      {
+        "id": "e026",
+        "name": "Warrior III",
+        "sets": 2,
+        "reps": 1,
+        "restSeconds": 30,
+        "videoUrl": "https://www.youtube.com/embed/F7VhYFzRRoI",
+        "muscleGroup": "Balance, Full Body",
+        "instructions": "Stand on one leg, hinge forward until body parallel to floor, arms extended forward. Hold 30 seconds each side."
+      },
+      {
+        "id": "e027",
+        "name": "Wheel Pose",
+        "sets": 3,
+        "reps": 1,
+        "restSeconds": 45,
+        "videoUrl": "https://www.youtube.com/embed/FvATaFP4rHA",
+        "muscleGroup": "Spine, Chest, Shoulders",
+        "instructions": "Lie on back, plant feet near hips, hands by ears. Press into hands and feet to lift body into bridge. Hold 30 seconds."
+      },
+      {
+        "id": "e028",
+        "name": "Firefly Pose",
+        "sets": 2,
+        "reps": 1,
+        "restSeconds": 60,
+        "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "muscleGroup": "Core, Arms, Hamstrings",
+        "instructions": "Deep squat, thread arms under thighs. Lift feet off ground, extend legs forward balancing on hands. Hold 15-20 seconds."
+      }
+    ]
+  },
+  {
+    "id": "w007",
+    "title": "Inferno HIIT",
+    "category": "HIIT",
+    "difficulty": "ADVANCED",
+    "duration": 30,
+    "description": "Maximum intensity 30-minute HIIT session with 40 seconds on, 20 seconds rest. Push your limits and burn serious calories.",
+    "imageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800",
+    "exercises": [
+      {
+        "id": "e029",
+        "name": "Squat Jumps",
+        "sets": 4,
+        "reps": 15,
+        "restSeconds": 20,
+        "videoUrl": "https://www.youtube.com/embed/CVaEhXotL7M",
+        "muscleGroup": "Legs, Glutes",
+        "instructions": "Squat down to parallel, then explode upward jumping as high as possible. Land softly and immediately squat again."
+      },
+      {
+        "id": "e030",
+        "name": "Burpee to Pull-up",
+        "sets": 4,
+        "reps": 10,
+        "restSeconds": 20,
+        "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "muscleGroup": "Full Body",
+        "instructions": "Perform full burpee, then jump to bar and complete a pull-up at the top. Drop down, repeat immediately."
+      },
+      {
+        "id": "e031",
+        "name": "Kettlebell Swings",
+        "sets": 4,
+        "reps": 20,
+        "restSeconds": 20,
+        "videoUrl": "https://www.youtube.com/embed/YSxHifyI6s8",
+        "muscleGroup": "Posterior Chain, Core",
+        "instructions": "Hinge at hips, swing kettlebell between legs, drive hips forward to propel weight to shoulder height. Control the descent."
+      },
+      {
+        "id": "e032",
+        "name": "Push-up to Renegade Row",
+        "sets": 4,
+        "reps": 10,
+        "restSeconds": 20,
+        "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "muscleGroup": "Chest, Back, Core",
+        "instructions": "In plank with dumbbells, do push-up, then row right dumbbell to hip, then left. Keep hips square throughout."
+      },
+      {
+        "id": "e033",
+        "name": "Assault Bike Sprint",
+        "sets": 6,
+        "reps": 1,
+        "restSeconds": 20,
+        "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "muscleGroup": "Full Body",
+        "instructions": "All-out effort on assault bike for 20 seconds using both arms and legs. Aim for maximum calorie output."
+      }
+    ]
+  },
+  {
+    "id": "w008",
+    "title": "Full Body Flexibility Reset",
+    "category": "FLEXIBILITY",
+    "difficulty": "BEGINNER",
+    "duration": 45,
+    "description": "Comprehensive stretching and mobility work to reduce tension, improve range of motion, and aid muscle recovery.",
+    "imageUrl": "https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?w=800",
+    "exercises": [
+      {
+        "id": "e034",
+        "name": "Standing Forward Fold",
+        "sets": 3,
+        "reps": 1,
+        "restSeconds": 15,
+        "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "muscleGroup": "Hamstrings, Lower Back",
+        "instructions": "Stand tall, hinge at hips and let upper body hang. Bend knees slightly if needed. Hold 45 seconds, breathe into tightness."
+      },
+      {
+        "id": "e035",
+        "name": "Hip Flexor Lunge Stretch",
+        "sets": 2,
+        "reps": 1,
+        "restSeconds": 15,
+        "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "muscleGroup": "Hip Flexors, Quads",
+        "instructions": "Low lunge position with back knee down. Tuck pelvis under and shift weight forward. Feel stretch in front of back hip. 45 sec/side."
+      },
+      {
+        "id": "e036",
+        "name": "Figure-4 Glute Stretch",
+        "sets": 2,
+        "reps": 1,
+        "restSeconds": 15,
+        "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "muscleGroup": "Glutes, Piriformis",
+        "instructions": "Lie on back, cross right ankle over left knee. Pull left thigh toward chest. Hold 1 minute each side."
+      },
+      {
+        "id": "e037",
+        "name": "Thoracic Spine Rotation",
+        "sets": 3,
+        "reps": 10,
+        "restSeconds": 30,
+        "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "muscleGroup": "Upper Back, Spine",
+        "instructions": "Side-lying with knees stacked at 90°. Rotate upper arm toward floor behind you. Follow hand with eyes. 10 reps each side."
+      },
+      {
+        "id": "e038",
+        "name": "Neck & Shoulder Release",
+        "sets": 2,
+        "reps": 1,
+        "restSeconds": 15,
+        "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "muscleGroup": "Neck, Shoulders, Traps",
+        "instructions": "Sit tall, drop right ear to right shoulder. Place right hand gently on head (no pulling). Hold 45 seconds each side."
+      },
+      {
+        "id": "e039",
+        "name": "Supine Spinal Twist",
+        "sets": 2,
+        "reps": 1,
+        "restSeconds": 0,
+        "videoUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+        "muscleGroup": "Lower Back, IT Band",
+        "instructions": "Lie on back, draw right knee to chest, let it fall across body to left. Extend right arm. Hold 1 minute each side. Breathe deeply."
+      }
+    ]
+  }
+]

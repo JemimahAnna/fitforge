@@ -1,0 +1,24 @@
+[
+  {
+    "id": "u001",
+    "name": "Alex Rivera",
+    "email": "alex.rivera@fitforge.io",
+    "age": 29,
+    "weight": 78,
+    "height": 180,
+    "fitnessGoal": "MUSCLE_GAIN",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=AlexRivera&backgroundColor=b6e3f4",
+    "createdAt": "2024-01-15T08:00:00Z"
+  },
+  {
+    "id": "u002",
+    "name": "Jordan Lee",
+    "email": "jordan.lee@fitforge.io",
+    "age": 34,
+    "weight": 65,
+    "height": 168,
+    "fitnessGoal": "WEIGHT_LOSS",
+    "avatarUrl": "https://api.dicebear.com/7.x/avataaars/svg?seed=JordanLee&backgroundColor=c0aede",
+    "createdAt": "2024-02-01T09:30:00Z"
+  }
+]
